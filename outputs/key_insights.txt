@@ -1,0 +1,20 @@
+📊 Data Coverage:
+   • Sentiment data: 2018-02-01 to 2025-05-02 (2644 records)
+   • Trading data: 2024-03-13 to 2025-05-01 (23285 records)
+
+😨 Market Sentiment Analysis:
+   • Dominant sentiment: Fear (781 days, 29.5%)
+   • Average Fear & Greed Index: 47.0
+   • Most extreme fear day: 2019-08-22 (Value: 5)
+   • Most greedy day: 2019-06-26 (Value: 95)
+
+💰 Trading Behavior Analysis:
+   • Total trading volume: $520,987,361.21
+   • Average trade size: $22,374.38
+   • Active traders: 7 unique accounts
+   • Buy vs Sell ratio: 49.8% BUY, 50.2% SELL
+
+🎯 Trading Strategy Insights:
+   • Peak trading hour: 22:00 (highest volume)
+   • Market concentration: Top 10 accounts control 100.0% of volume
+   • High concentration suggests whale influence on market movements
